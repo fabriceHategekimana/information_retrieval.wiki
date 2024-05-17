@@ -1,0 +1,32 @@
+@startuml
+scale 2
+
+object base
+
+object positif1 {
+	0.00099
+}
+
+object negatif1 {
+	0.00001
+}
+
+object positif2 {
+	0.00999
+}
+
+object negatif2 {
+	0.98901
+}
+
+base --> malade : 1/1000
+base --> sain : 999/1000
+
+malade --> positif1 : 99/100
+malade --> negatif1 : 1/100
+
+sain --> positif2 : 1/100
+sain --> negatif2 : 99/100
+
+
+@enduml

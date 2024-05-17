@@ -1,0 +1,1 @@
+The <b><i>boolean model</b></i> is a simple retrieval model based set theory on <b><i>boolean algebra</b></i>. The concept of a set is intuitive, <b><i>index terms</b></i> and queries are specified as <b><i>boolean</b></i> expressions. The <b><i>boolean model</b></i> provides easy tools that are easy to be grasped by a common user of an information retrieval system. 
